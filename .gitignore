@@ -1,0 +1,9 @@
+# === Backend Ignore ===
+Backend/node_modules/
+Backend/dist/
+Backend/.env
+Backend/.DS_Store
+Backend/npm-debug.log*
+Backend/yarn-debug.log*
+Backend/yarn-error.log*
+Backend/*.log
